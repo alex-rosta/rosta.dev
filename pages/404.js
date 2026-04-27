@@ -16,7 +16,7 @@ const Custom404 = () => {
   return (
     <div className="flex justify-center items-center h-screen">
       <h1 className="text-4xl">Page Not Found</h1>
-      <p className="text-lg">Redirecting to home page in 1 seconds...</p>
+      <p className="text-lg">Redirecting to home page in 1 second...</p>
     </div>
   );
 };

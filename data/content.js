@@ -6,7 +6,7 @@ export const AboutContent = () => {
     <div className="flex items-center justify-end w-full">
       <Image
         src="https://i.postimg.cc/DZNC6H4D/processed-B30-E3881-60-F2-474-D-A014-B7895-EBAA0-BB-1.jpg"
-        alt="dummy image"
+        alt="Alexander Rosta portrait"
         width={500}
         height={500}
         className="object-right rounded-lg"
@@ -20,7 +20,7 @@ export const IAMContent = () => {
     <div className="flex items-center justify-end w-full">
       <Image
         src="/images/devops.jpg"
-        alt="dummy image"
+        alt="DevOps learning roadmap"
         width={500}
         height={500}
         className="object-right rounded-lg"
@@ -35,7 +35,7 @@ export const KubernetesContent = () => {
     <div className="flex items-center justify-end w-full">
       <Image
         src="/images/tessa.jpg"
-        alt="dummy image"
+        alt="Tessa the cat"
         width={500}
         height={500}
         className="object-right rounded-lg"
@@ -50,7 +50,7 @@ export const HomeLabContent = () => {
     <div className="flex items-center justify-end w-full">
       <Image
         src="/images/homelab.webp"
-        alt="dummy image"
+        alt="Homelab server setup"
         width={500}
         height={500}
         className="object-right rounded-lg"

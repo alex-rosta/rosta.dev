@@ -1,4 +1,3 @@
-'use client';
 import { Tabs } from '@/components/ui/tabs';
 import {
   KubernetesContent,
@@ -13,7 +12,7 @@ import { WavyBackground } from '@/components/ui/wavy-background';
 const FlipWords = dynamic(() => import('@/components/ui/flip-words'), {
   ssr: false,
 });
-export default function TabsDemo() {
+export default function AboutPage() {
   const tabs = [
     {
       title: aboutPageText.tabs.aboutMe.title,
@@ -110,9 +109,9 @@ export default function TabsDemo() {
   ];
 
   return (
-    <WavyBackground className="absolute inset-0 z-40">
-      <div className="h-[20rem] md:h-[40rem] [perspective:1000px] relative b flex flex-col max-w-5xl mx-auto w-full  items-start justify-start my-40">
-        <Tabs tabs={tabs} />
+    <WavyBackground className="z-40 w-full" containerClassName="h-screen overflow-hidden">
+      <div className="h-[20rem] md:h-[40rem] [perspective:1000px] relative flex flex-col max-w-5xl mx-auto w-full items-start justify-start">
+        <Tabs tabs={tabs} contentClassName="mt-8 md:mt-16" />
       </div>
     </WavyBackground>
   );

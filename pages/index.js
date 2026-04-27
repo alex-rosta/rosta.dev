@@ -4,7 +4,7 @@ import { TypewriterEffectSmooth } from '@/components/ui/typewriter-effect';
 import Link from 'next/link';
 import { siteConfig } from '@/data/config/site';
 
-export default function VortexDemoSecond() {
+export default function HomePage() {
   const words = [
     {
       text: siteConfig.homePage.title,
@@ -12,13 +12,13 @@ export default function VortexDemoSecond() {
     },
   ];
   return (
-    <div className="w-screen mx-auto rounded-md  h-screen overflow-hidden">
+    <div className="w-screen mx-auto rounded-md h-screen overflow-hidden">
       <Vortex
         backgroundColor="black"
         rangeY={800}
         particleCount={1000}
         baseHue={120}
-        className="flex items-center flex-col justify-center px-2 md:px-10  py-4 w-full h-full"
+        className="flex items-center flex-col justify-center px-2 md:px-10 py-4 w-full h-full"
       >
         <TypewriterEffectSmooth words={words} />
         <p className="text-white text-sm md:text-2xl max-w-xl mt-6 text-center">

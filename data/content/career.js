@@ -1,5 +1,4 @@
 // Career Timeline Content
-// This file contains all career-related content that can be easily updated
 
 export const careerTimelineData = [
   {
@@ -21,11 +20,11 @@ export const careerTimelineData = [
       ],
       textBlocks: [
         {
-          text: 'Managing EHR application environments for 9+ regions in Sweden. \n\nAutomating infrastructure management tasks using whatever tools fit the job, such as PowerShell, Python, Terraform, Ansible and more.',
+          text: 'Managing EHR application environments for 9+ regions in Sweden, and one country. \n\nAutomating infrastructure management tasks using whatever tools fit the job, such as PowerShell, Python, Terraform, Ansible and more.',
           type: 'description',
         },
         {
-          text: '✅ Automation\n✅ Infrastructure Management\n✅ Red Hat Build of Keycloak\n✅ Python\n✅ Terraform\n✅ Ansible Automation Platform',
+          text: '✅ Automation\n✅ Infrastructure Management\n✅ Red Hat Build of Keycloak\n✅ Python\n✅ Terraform\n✅ Ansible Automation Platform\n✅ Identity Brokering\n✅ Devops\n✅ OpenShift',
           type: 'achievements',
         },
       ],

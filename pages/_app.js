@@ -10,10 +10,13 @@ function MyApp({ Component, pageProps }) {
         <title>{siteConfig.title}</title>
         <meta name="description" content={siteConfig.description} />
         <meta name="author" content={siteConfig.author} />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <Header />
-      <Component {...pageProps} />
+      <main>
+        <Component {...pageProps} />
+      </main>
     </>
   );
 }

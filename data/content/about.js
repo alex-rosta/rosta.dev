@@ -51,7 +51,7 @@ export const aboutPageContent = {
       gradient: 'from-yellow-500 to-yellow-700',
       content: {
         title: 'Homelab',
-        description: "Where I host this applicaton and other services. It's a place where I can test new technologies and learn new things.",
+        description: "Where I host this application and other services. It's a place where I can test new technologies and learn new things.",
         buttonText: 'View setup',
         buttonLink: '/lab',
         imageUrl: '/images/homelab.webp'
