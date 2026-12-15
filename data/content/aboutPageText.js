@@ -40,12 +40,10 @@ export const aboutPageText = {
       buttonText: 'View Career',
       buttonLink: '/career',
     },
-    learning: {
-      title: 'Learning',
-      mainTitle: 'Aspirations',
-      description: "I'm currently mastering Devops concepts. Kubernetes, CI/CD, Helm and more.",
-      buttonText: 'View Roadmap',
-      buttonLink: 'https://roadmap.sh/devops',
+    projects: {
+      title: 'Projects',
+      mainTitle: 'Projects',
+      description: "A selection of things I've built or worked on. Browse by category or check out the blog.",
     },
     homelab: {
       title: 'Homelab',
@@ -57,11 +55,12 @@ export const aboutPageText = {
     cat: {
       title: 'Cat?',
       mainTitle: 'Tessa',
-      get description() {
+      // Takes the current { year, month } from useCurrentMonth() rather than reading
+      // the clock itself, so the server and client render the same text.
+      description({ year, month }) {
         const start = new Date(2023, 5);
-        const now = new Date();
-        let years = now.getFullYear() - start.getFullYear();
-        let months = now.getMonth() - start.getMonth();
+        let years = year - start.getFullYear();
+        let months = month - start.getMonth();
         if (months < 0) { years--; months += 12; }
         const parts = [];
         if (years > 0) parts.push(`${years} year${years > 1 ? 's' : ''}`);

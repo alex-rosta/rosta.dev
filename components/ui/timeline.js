@@ -1,12 +1,12 @@
 'use client';
 import { useScroll, useTransform, motion } from 'framer-motion';
 import React, { useEffect, useRef, useState } from 'react';
+import { useCurrentMonth } from '@/lib/use-current-month';
 
-function getItExperience() {
+function getItExperience({ year, month }) {
   const start = new Date(2019, 5);
-  const now = new Date();
-  let years = now.getFullYear() - start.getFullYear();
-  let months = now.getMonth() - start.getMonth();
+  let years = year - start.getFullYear();
+  let months = month - start.getMonth();
   if (months < 0) { years--; months += 12; }
   const parts = [];
   if (years > 0) parts.push(`${years} year${years > 1 ? 's' : ''}`);
@@ -18,6 +18,7 @@ export const Timeline = ({ data }) => {
   const ref = useRef(null);
   const containerRef = useRef(null);
   const [height, setHeight] = useState(0);
+  const currentMonth = useCurrentMonth();
 
   useEffect(() => {
     if (ref.current) {
@@ -52,7 +53,7 @@ export const Timeline = ({ data }) => {
           <div className="flex items-center gap-3 bg-green-50 dark:bg-gray-800 px-4 py-3 rounded-xl border border-green-200 dark:border-green-700">
             <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
             <p className="text-sm font-medium text-green-600 dark:text-green-400">
-              {getItExperience()} in IT
+              {getItExperience(currentMonth)} in IT
             </p>
           </div>
         </div>

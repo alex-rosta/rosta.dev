@@ -43,7 +43,7 @@ Each tab has the following editable fields:
 **Cat Tab (`cat`):**
 - `title`: Tab title
 - `mainTitle`: Main heading in the tab content
-- `description`: Description text
+- `description`: Function that returns the description text for a given `{ year, month }` (it works out Tessa's age)
 - `buttonText`: Set to `null` (no button)
 - `buttonLink`: Set to `null` (no link)
 

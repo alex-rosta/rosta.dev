@@ -3,12 +3,10 @@
 
 export { careerTimelineData } from './career';
 export { homelabContent } from './lab';
-export { aboutPageContent } from './about';
 
 // Export components from content.js
 export { 
   AboutContent, 
-  IAMContent, 
   KubernetesContent, 
   HomeLabContent 
 } from '../content';

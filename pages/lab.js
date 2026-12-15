@@ -1,11 +1,19 @@
 import React from 'react';
+import Link from 'next/link';
 import Image from 'next/image';
 import { TracingBeam } from '@/components/ui/tracing-beam';
 import { homelabContent } from '@/data/content/lab';
 
 export default function LabPage() {
   return (
-    <TracingBeam className="px-10">
+    <div className="w-full">
+      {/* Back Button */}
+      <div className="max-w-2xl mx-auto px-10 pt-24 pb-8">
+        <Link href="/" className="text-green-600 dark:text-green-400 hover:underline text-sm font-medium inline-flex items-center gap-1">
+          ← Back to home
+        </Link>
+      </div>
+      <TracingBeam className="px-10">
       <div className="max-w-2xl mx-auto antialiased pt-4 relative">
         {homelabContent.map((item, index) => (
           <div key={`content-${index}`} className="mb-10">
@@ -20,8 +28,8 @@ export default function LabPage() {
                 <Image
                   src={item.image}
                   alt={item.imageAlt || "homelab image"}
-                  height="1000"
-                  width="1000"
+                  width={1000}
+                  height={Math.round((1000 * item.image.height) / item.image.width)}
                   className="rounded-lg mb-10 object-cover"
                 />
               )}
@@ -31,5 +39,6 @@ export default function LabPage() {
         ))}
       </div>
     </TracingBeam>
+    </div>
   );
 }

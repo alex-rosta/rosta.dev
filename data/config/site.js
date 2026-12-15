@@ -7,14 +7,6 @@ export const siteConfig = {
   author: 'Alexander Rosta',
   url: 'https://rosta.dev',
   
-  // Home page content
-  homePage: {
-    title: 'rosta.dev',
-    subtitle: "welcome to my page! have a look around and see what I'm up to.",
-    ctaText: "Let's go!",
-    ctaLink: '/about'
-  },
-  
   // Navigation links
   socialLinks: {
     spotify: 'https://open.spotify.com/playlist/5whHI7frkx9JgpYVV1RzKh?si=52b6961020ae4875',

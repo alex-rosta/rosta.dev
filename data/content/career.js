@@ -1,5 +1,13 @@
 // Career Timeline Content
 
+import cambio from '@/public/images/cambio.webp';
+import healthcare from '@/public/images/healthcare.webp';
+import regionsormland from '@/public/images/regionsormland.webp';
+import hpe from '@/public/images/hpe.webp';
+import azure from '@/public/images/azure.webp';
+import gibon from '@/public/images/gibon.png';
+import nykoping from '@/public/images/nykoping.webp';
+
 export const careerTimelineData = [
   {
     title: '2025may-now',
@@ -8,12 +16,12 @@ export const careerTimelineData = [
         'Working at Cambio Group as a Systems Engineer. Main focus is on automation and infrastructure management.',
       images: [
         {
-          src: '/images/cambio.jpg',
+          src: cambio,
           alt: 'Cambio template',
           type: 'image',
         },
         {
-          src: '/images/healthcare.jpg',
+          src: healthcare,
           alt: 'Healthcare template',
           type: 'image',
         },
@@ -24,7 +32,7 @@ export const careerTimelineData = [
           type: 'description',
         },
         {
-          text: '✅ Automation\n✅ Infrastructure Management\n✅ Red Hat Build of Keycloak\n✅ Python\n✅ Terraform\n✅ Ansible Automation Platform\n✅ Identity Brokering\n✅ Devops\n✅ OpenShift',
+          text: '✅ IaC\n✅ Red Hat Build of Keycloak\n✅ Ansible Automation Platform\n✅ Identity Brokering\n✅ Devops\n✅ OpenShift',
           type: 'achievements',
         },
       ],
@@ -35,26 +43,26 @@ export const careerTimelineData = [
     title: '2023feb-2025may',
     content: {
       description:
-        'Working at Region Sörmland as an infrastructure engineer. My main focus is on IAM and Server/Storage/Backup.',
+        'Working at Region Sörmland as an Infrastructure Engineer. My main focus is on IAM and Server/Storage/Backup.',
       images: [
         {
-          src: '/images/regionsormland.jpg',
+          src: regionsormland,
           alt: 'Region Sörmland template',
           type: 'image',
         },
         {
-          src: '/images/hpe.jpg',
+          src: hpe,
           alt: 'hpe template',
           type: 'image',
         },
       ],
       textBlocks: [
         {
-          text: 'Working with enterprise infrastructure, I have learned a lot about Identity Access Management, Server, Storage and Backup.\n\nMy biggest project is the development and implementation of a new on-premise Identity Provider for the region, Which now over 60 business critical applications are using everyday, 24/7.',
+          text: 'Working with enterprise infrastructure, I have learned a lot about Identity Access Management, Server, Storage and Backup.\n\nI worked 50% as the lead of the Identity Access Management team, and other 50% in the Server/Storage/Backup team maintaining the virtualization environment and the datacenters.',
           type: 'description',
         },
         {
-          text: '✅ PhenixID\n✅ Active Directory\n✅ Entra ID\n✅ vSphere,\n✅ PKI\n✅ Linux ',
+          text: '✅ PhenixID\n✅ Active Directory\n✅ Entra ID\n✅ vSphere,\n✅ PKI\n✅ Linux\n✅ HPE Synergy\n✅ HPE Primera',
           type: 'achievements',
         },
       ],
@@ -67,12 +75,12 @@ export const careerTimelineData = [
         'Worked at Gibon as an IT consultant. My main focus was on Azure and Microsoft 365.',
       images: [
         {
-          src: '/images/azure.jpg',
+          src: azure,
           alt: 'azure template',
           type: 'image',
         },
         {
-          src: '/images/gibon.png',
+          src: gibon,
           alt: 'Gibon template',
           type: 'image',
         },
@@ -93,15 +101,15 @@ export const careerTimelineData = [
     title: '2019-2021',
     content: {
       description:
-        'Started as a support engineer at a municipality and region.',
+        'Started as a support technician at a municipality and region.',
       images: [
         {
-          src: '/images/regionsormland.jpg',
+          src: regionsormland,
           alt: 'support template',
           type: 'image',
         },
         {
-          src: '/images/nykoping.webp',
+          src: nykoping,
           alt: 'it support template',
           type: 'image',
         },
