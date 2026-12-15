@@ -98,3 +98,11 @@ body {
   transform: translateY(-4px);
   box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
 }
+
+/* Homelab diagram: moves the dashes of a highlighted connection in its direction.
+   The distance is a multiple of every animated dash pattern in components/lab/theme.js. */
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
