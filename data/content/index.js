@@ -3,6 +3,7 @@
 
 export { careerTimelineData } from './career';
 export { homelabContent } from './lab';
+export { visitedCountries } from './travel';
 
 // Export components from content.js
 export { 

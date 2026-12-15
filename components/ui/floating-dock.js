@@ -55,6 +55,8 @@ const FloatingDockMobile = ({ items, className }) => {
                 <Link
                   href={item.href}
                   key={item.title}
+                  aria-label={item.title}
+                  prefetch={item.prefetch}
                   className="h-10 w-10 rounded-full bg-neutral-900 flex items-center justify-center"
                 >
                   <div className="h-4 w-4">{item.icon}</div>
@@ -92,7 +94,7 @@ const FloatingDockDesktop = ({ items, className }) => {
   );
 };
 
-function IconContainer({ mouseX, title, icon, href }) {
+function IconContainer({ mouseX, title, icon, href, prefetch }) {
   const ref = useRef(null);
   const isExternal = href.startsWith('http');
 
@@ -137,7 +139,7 @@ function IconContainer({ mouseX, title, icon, href }) {
   const [hovered, setHovered] = useState(false);
 
   return (
-    <Link href={href} target={isExternal ? '_blank' : undefined} rel={isExternal ? 'noopener noreferrer' : undefined}>
+    <Link href={href} prefetch={prefetch} aria-label={title} target={isExternal ? '_blank' : undefined} rel={isExternal ? 'noopener noreferrer' : undefined}>
       <motion.div
         ref={ref}
         style={{ width, height }}
